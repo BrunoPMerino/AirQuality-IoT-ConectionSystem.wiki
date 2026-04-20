@@ -67,6 +67,48 @@ El sistema evolucionó hacia una solución IoT completa incorporando:
 
 ---
 
+## Calendario de Reuniones y Seguimiento
+
+### Inicio del segundo corte: 6 de abril
+
+---
+
+### Lunes 6 de abril – Organización y asignación de tareas
+
+**Objetivos:**
+
+- Definir el alcance del segundo corte enfocado en IoT.  
+- Establecer la arquitectura del sistema con conectividad (ESP32 + servidor web).  
+- Distribuir responsabilidades entre los integrantes (hardware, software, dashboard).  
+- Planificar el desarrollo del sistema multitarea y la integración de componentes.  
+
+---
+
+### Lunes 13 de abril – Revisión de avances y resolución de dudas
+
+**Objetivos:**
+
+- Verificar funcionamiento del sistema con conectividad WiFi.  
+- Validar el envío de datos al dashboard en tiempo real.  
+- Revisar integración entre sensores, lógica de fusión y servidor web.  
+- Resolver problemas técnicos (lecturas inestables, comunicación, endpoints HTTP).  
+- Ajustar el modelo de fusión según el comportamiento observado.  
+
+---
+
+### Lunes 19 de abril – Ajustes finales y entrega del proyecto
+
+**Objetivos:**
+
+- Validar funcionamiento completo del sistema (hardware + software + IoT).  
+- Verificar estabilidad del sistema en operación continua.  
+- Ajustar comportamiento de actuadores (LED, buzzer, LCD).  
+- Revisar funcionamiento del dashboard (datos, histórico y control remoto).  
+- Realizar pruebas finales según el protocolo definido.  
+- Consolidar documentación y preparar entrega final del proyecto.  
+
+---
+
 ## Variables Monitoreadas
 
 El sistema mide:
@@ -98,19 +140,10 @@ Estos valores se adaptan para el contexto del sistema como base para la lógica 
 Durante el diseño e implementación del sistema se aplicaron los siguientes principios:
 
 - **Arquitectura en capas (Layered Architecture)**  
-  Separación entre sensado, procesamiento, comunicación y aplicación.
-
 - **Diseño modular**  
-  Separación de funcionalidades en componentes independientes.
-
 - **Sistemas en tiempo real (soft real-time)**  
-  Uso de tareas periódicas para garantizar adquisición continua de datos.
-
 - **Multitarea (FreeRTOS)**  
-  Separación de procesos críticos (sensores, servidor, actuadores).
-
 - **Comunicación basada en HTTP**  
-  Para interoperabilidad y simplicidad de integración.
 
 ---
 
